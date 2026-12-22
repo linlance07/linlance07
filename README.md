@@ -7,10 +7,6 @@
   <a href="mailto:colinrolanced@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 💜 What I love building
-
-I love building **AI agents** that do real work, **MCP tools** that give LLMs hands, and **event-driven backends** that stay fast under load. If it saves someone hours, I'm in.
-
 ### 🧰 Tech I've worked with
 
 💻 **Languages** &nbsp;`Java` `Python` `SQL` `JavaScript` `HTML/CSS` `Bash`<br />
