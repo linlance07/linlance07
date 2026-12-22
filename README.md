@@ -5,6 +5,7 @@
   <a href="https://www.linkedin.com/in/colin-rolance-d-304044209/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
   <a href="https://linlance07.github.io/Colin-Portfolio/Colin-Rolance-D-Resume.pdf"><img src="https://img.shields.io/badge/Resume-EA580C?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
   <a href="mailto:colinrolanced@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=linlance07&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views" />
 </p>
 
 ### 🧰 Tech I've worked with
