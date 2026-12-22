@@ -9,10 +9,7 @@
 
 ### 💜 What I love building
 
-- 🤖 AI agents that do real work, like testing apps and reviewing code
-- 🔌 Tools that give LLMs hands: MCP servers, Copilot skills & hooks
-- ⚙️ Backend and event-driven systems that stay fast under load
-- 🛠️ Dev tools that take the boring parts out of engineering
+I love building **AI agents** that do real work, **MCP tools** that give LLMs hands, and **event-driven backends** that stay fast under load. If it saves someone hours, I'm in.
 
 ### 🧰 Tech I've worked with
 
@@ -21,7 +18,7 @@
 📡 **Data** &nbsp;`Kafka` `Redis` `MariaDB`<br />
 🤖 **AI** &nbsp;`MCP` `Copilot SDK` `OpenAI` `Azure OpenAI` `Claude` `ONNX Runtime` `LangChain4j`<br />
 🛠️ **DevOps** &nbsp;`Docker` `Git` `GitLab CI/CD` `Maven` `Grafana` `Jira`<br />
-🧪 **Testing** &nbsp;`Appium` `ADB` `JUnit` `Testcontainers` `JMH`
+🧪 **Testing** &nbsp;`Appium` `ADB` `JUnit`
 
 <p align="center">
   <a href="https://leetcode.com/u/lin_lance_07/"><img src="https://img.shields.io/badge/LeetCode-Guardian%20%C2%B7%202215-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1A1A1A" alt="LeetCode Guardian, max rating 2215" /></a>
